@@ -1,0 +1,10 @@
+dataset:
+  train: ./train.csv
+  test: ./test.csv
+target_column: FloodProbability
+competition:
+  metric: r2
+  metric_direction: maximize
+submission_format:
+  id_column: id
+  prediction_column: FloodProbability
